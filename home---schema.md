@@ -70,3 +70,10 @@ Plays
 | id (P)                 |bigint   | not null  |            |   |
 | user_id                |integer  | not null  |            |   |
 | post_id                |integer  | not null  |            |   |
+
+Type 
+Plays
+| column_type            | type    | nullable  | collation  |   |
+|------------------------|---------|-----------|------------|---|
+| id (P)                 |bigint   | not null  |            |   |
+| name                   |integer  | not null  |            |   |
