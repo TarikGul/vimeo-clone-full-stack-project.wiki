@@ -51,6 +51,8 @@ posts
 | type_id                |integer  | not null  |            |   |
 | active_storage_video_id|integer  | not null  |            |   |
 | description            |integer  | not null  |            |   | 
+| password_protected     |boolean  | not null  |            |   |
+| password_digest        |integer  | null      |            |   |
 
 >posts have to have a video attached to them.
 
@@ -61,3 +63,10 @@ Followers
 | user_id                |integer  | not null  |            |   |
 | follower_id            |integer  | not null  |            |   |
 >Joins table in order to find followers
+
+Plays
+| column_type            | type    | nullable  | collation  |   |
+|------------------------|---------|-----------|------------|---|
+| id (P)                 |bigint   | not null  |            |   |
+| user_id                |integer  | not null  |            |   |
+| post_id                |integer  | not null  |            |   |
