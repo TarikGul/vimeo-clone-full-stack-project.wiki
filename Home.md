@@ -53,3 +53,11 @@ posts
 | description            |integer  | not null  |            |   | 
 
 >posts have to have a video attached to them.
+
+Followers
+| column_type            | type    | nullable  | collation  |   |
+|------------------------|---------|-----------|------------|---|
+| id (P)                 |bigint   | not null  |            |   |
+| user_id                |integer  | not null  |            |   |
+| follower_id            |integer  | not null  |            |   |
+>Joins table in order to find followers
