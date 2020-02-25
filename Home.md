@@ -18,7 +18,7 @@ likes
 | id (P)         |bigint   | not null  |            |   |
 | user_id        |integer  | not null  |            |   |
 | comment_id     |integer  | not null  |            |   |            
-# A like is attatched to both a user and a comment 
+> A like is attatched to both a user and a comment 
 
 comments
 | column_type      | type    | nullable  | collation  |   |
@@ -52,4 +52,4 @@ posts
 | active_storage_video_id|integer  | not null  |            |   |
 | description            |integer  | not null  |            |   | 
 
-#posts have to have a video attached to them.
+>posts have to have a video attached to them.
