@@ -1,1 +1,1 @@
-something
+Welcome to my Vimeo Clone App. Its going to be pretty cool.
