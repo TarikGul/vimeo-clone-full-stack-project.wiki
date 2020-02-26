@@ -56,7 +56,7 @@ posts
 >going passwords are for password protected video sharing
 >posts have to have a video attached to them.
 
-Followers
+followers
 | column_type            | type    | nullable  | collation  |   |
 |------------------------|---------|-----------|------------|---|
 | id (P)                 |bigint   | not null  |            |   |
@@ -64,15 +64,14 @@ Followers
 | follower_id            |integer  | not null  |            |   |
 >Joins table in order to find followers
 
-Plays
+plays
 | column_type            | type    | nullable  | collation  |   |
 |------------------------|---------|-----------|------------|---|
 | id (P)                 |bigint   | not null  |            |   |
 | user_id                |integer  | not null  |            |   |
 | post_id                |integer  | not null  |            |   |
 
-Type 
-Plays
+type 
 | column_type            | type    | nullable  | collation  |   |
 |------------------------|---------|-----------|------------|---|
 | id (P)                 |bigint   | not null  |            |   |
