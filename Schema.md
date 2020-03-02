@@ -1,6 +1,7 @@
 # Database Schema
 
-### users
+## users
+------------------------------
 | column_type    | type    | details                  |
 |----------------|---------|--------------------------|
 | id             |bigint   | not null, primary key    |
@@ -10,7 +11,8 @@
 | session_token  |string   | not null, indexed, unique|            
 
   
-### likes
+## likes
+------------------------------
 | column_type    | type    | details                         |
 |----------------|---------|---------------------------------|
 | id             |bigint   | not null, primary key           |
