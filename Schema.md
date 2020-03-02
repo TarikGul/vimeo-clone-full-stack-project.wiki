@@ -20,7 +20,8 @@
 | comment_id     |integer  | not null, indexed, foreign key  |           
 > A like is attatched to both a user and a comment 
 
-### comments
+## comments
+----------------------------
 | column_type      | type    | details                       | 
 |------------------|---------|-------------------------------|
 | id               |bigint   | not null, primary key         |
@@ -29,7 +30,8 @@
 | post_id          |integer  | not null, indexed, foreign key|
 | body             |text     | not null                      |
 
-### posts
+## posts
+---------------------------
 | column_type            | type    | details                         |
 |------------------------|---------|---------------------------------|
 | id                     |bigint   | not null, primary key           |
@@ -42,7 +44,8 @@
 >going passwords are for password protected video sharing
 >posts have to have a video attached to them.
 
-### followers
+## followers
+-----------------------------------------
 | column_type            | type    | details                         | 
 |------------------------|---------|---------------------------------|
 | id                     |bigint   | not null, primary key           |
@@ -50,14 +53,16 @@
 | follower_id            |integer  | not null, indexed, foreign key  |
 >Joins table in order to find followers
 
-### video_plays
+## video_plays
+-----------------------------
 | column_type            | type    | details                         | 
 |------------------------|---------|---------------------------------|
 | id                     |bigint   | not null, primary key           |
 | user_id                |integer  | not null, indexed, foreign key  |
 | post_id                |integer  | not null, indexed, foreign key  |
 
-### video_categories 
+## video_categories
+--------------------------- 
 | column_type            | type    | details                |
 |------------------------|---------|------------------------|
 | id                     |bigint   | not null, primary key  |
