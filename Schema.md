@@ -41,6 +41,7 @@
 | description            |integer  | not null                        | 
 | password_protected     |boolean  | not null                        |
 | password_digest        |integer  |                                 |
+
 *(Bonus) passwords are for password protected video sharing
 *posts have to have a video attached to them.
 
