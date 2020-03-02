@@ -7,7 +7,7 @@
 - `DELETE /api/session/` -log out
 
 
-## `Posts`
+## `Video_Posts`
 - `GET /api/posts` -receive all video-bonus to add LRU cache with throttle
 - `GET /api/posts/:posts_id` -receive a video
 - `POST /api/posts` -create a new video
@@ -28,6 +28,13 @@
 - `POST /api/followers` -follow a user
 - `DELETE /api/followers` -remove a follow one has on a user
 * This is a joins table for users and followers
+
+## `Video_plays`
+- `POST /api/plays` -a video has been watched
+
+## `video_categories`
+- `GET /api/categories`
+- `GET /api/categories/:category_id`
 
 
 
